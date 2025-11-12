@@ -293,7 +293,7 @@ ggplot(df, aes(x = treatment, y = mean_hba1c)) +
 
 
 
-## Course Overview
+## <span style="font-size:80%">Review: Encoding Numbers for Perception</span> {.smaller}
 
 
 ::: columns
